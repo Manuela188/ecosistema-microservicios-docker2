@@ -1,0 +1,40 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+
+venv/
+.env
+
+# Backups
+
+backups/
+
+# Docker
+
+*.log
+
+# VS Code
+
+.vscode/
+
+# Windows
+
+Thumbs.db
+
+# Mac
+
+.DS_Store
+
+# Node
+
+node_modules/
+
+# Archivos temporales
+
+*.tmp
+*.temp
